@@ -9,7 +9,7 @@
 <body>
 
     <div class="wrapper">
-        <div class="form-wrapper"></div>
+        <div class="form-wrapper">
             <h1>Add User</h1>
             <form methods="POST" action="action.php">
                 <input type="text" name="name" placeholder="Name" required>

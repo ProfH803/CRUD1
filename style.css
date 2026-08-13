@@ -18,12 +18,12 @@ body {
 }
 
 h1 {
-    margi-bottom: 20px
+    margin-bottom: 20px;
 }
 
 a {
     padding: 8px 15px;
-    border-raduis: 4px;
+    border-radius: 4px;
     text-decoration: none;
     color: #fff;
     background: #7492ec;
@@ -81,5 +81,29 @@ textarea {
 }
 
 textarea {
+    height: 150px;
     resize: none;
+}
+
+.btn-box {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 5px;
+}
+
+.btn-box button {
+    padding: 8px 50px;
+    border: none;
+    font-size: 16px;
+    color: #fff;
+    border-radius: 4px;
+    cursor: pointer;
+    background: #7492ec;
+}
+
+.btn-box a {
+    background: transparent;
+    color:  #7492ec;
+    border: 2px solid #7492ec;
+    padding: 6px 50px;
 }
